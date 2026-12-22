@@ -11,6 +11,9 @@ and this project adheres to
 
 ### Added
 
+- **Dark mode:** the web app follows the visitor's `prefers-color-scheme`
+  setting. The light colours are unchanged. An instance style that sets its own
+  `--background-color` and `--text-color` keeps its palette in dark mode too.
 - **Currency setting:** the currency of deposits can be set with the `currency`
   field on the `leihbase` record, as an ISO 4217 code such as `GBP` or `USD`
   (defaults to `EUR`).
