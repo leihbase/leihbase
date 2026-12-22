@@ -142,6 +142,96 @@
       var(--background-color) 80%,
       #fff
     );
+
+    // Surfaces and accents used by components. The light values are the
+    // literals the components had; the dark block below derives each one
+    // from the background and text in effect, so an instance theme with
+    // its own light colours stays readable when the visitor prefers dark.
+    --surface-color: #fff;
+    --card-color: color-mix(in srgb, var(--background-color) 85%, #fff);
+    --card-border-color: color-mix(in srgb, var(--background-color) 90%, #000);
+    --surface-muted-color: #f9f9f9;
+    --surface-muted-border-color: #f3f3f3;
+    --popup-border-color: #ccc;
+    --hover-overlay-color: rgba(0, 0, 0, 0.05);
+    --danger-text-color: rgb(172, 19, 19);
+    --error-text-color: #d55136;
+    --success-text-color: #15b845;
+    --range-highlight-color: #ecf4fe;
+    --spinner-track-color: rgba(0, 0, 0, 0.1);
+    --spinner-color: rgba(0, 0, 0, 0.8);
+    --description-color: #666;
+  }
+}
+
+// Dark: the visitor's system preference. Base colours live in the base
+// layer, so an instance theme (the theme layer) still wins over them;
+// everything derived follows whichever colours are in effect.
+@layer base {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary-color: #4a4a50;
+    }
+    :root,
+    [data-base-theme] {
+      color-scheme: dark;
+      --background-color: #1b1b1d;
+      --secondary-color: #2a2a2e;
+      --text-color: #e3e3e6;
+    }
+  }
+}
+
+@layer utilities {
+  @media (prefers-color-scheme: dark) {
+    :root,
+    [data-base-theme] {
+      --primary-text-color: color-mix(in srgb, var(--background-color) 8%, #fff);
+      --input-background-color: color-mix(
+        in srgb,
+        var(--background-color) 90%,
+        #fff
+      );
+      --input-disabled-background-color: color-mix(
+        in srgb,
+        var(--background-color) 96%,
+        #fff
+      );
+      --surface-color: color-mix(in srgb, var(--background-color) 92%, #fff);
+      --card-color: color-mix(in srgb, var(--background-color) 94%, #fff);
+      --card-border-color: color-mix(
+        in srgb,
+        var(--background-color) 85%,
+        #fff
+      );
+      --surface-muted-color: color-mix(
+        in srgb,
+        var(--background-color) 95%,
+        #fff
+      );
+      --surface-muted-border-color: color-mix(
+        in srgb,
+        var(--background-color) 88%,
+        #fff
+      );
+      --popup-border-color: color-mix(
+        in srgb,
+        var(--text-color) 25%,
+        var(--background-color)
+      );
+      --hover-overlay-color: color-mix(in srgb, var(--text-color) 7%, transparent);
+      --danger-text-color: color-mix(in srgb, #ff6b6b 75%, var(--text-color));
+      --error-text-color: color-mix(in srgb, #ff8a65 75%, var(--text-color));
+      --success-text-color: color-mix(in srgb, #4cd486 75%, var(--text-color));
+      --range-highlight-color: color-mix(
+        in srgb,
+        var(--info-color) 30%,
+        var(--background-color)
+      );
+      --spinner-track-color: color-mix(in srgb, var(--text-color) 15%, transparent);
+      --spinner-color: color-mix(in srgb, var(--text-color) 85%, transparent);
+      --description-color: var(--text-color-light);
+    }
   }
 }
 
@@ -159,6 +249,15 @@ body {
 
 a {
   color: color-mix(in srgb, var(--primary-color) 75%, #000);
+}
+@media (prefers-color-scheme: dark) {
+  a {
+    color: color-mix(in srgb, var(--primary-color) 40%, var(--text-color));
+  }
+  // Form text follows the theme's text colour, not the browser's field text.
+  .lb-input {
+    color: var(--text-color);
+  }
 }
 
 strong {

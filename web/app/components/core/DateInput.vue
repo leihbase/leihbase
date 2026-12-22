@@ -107,7 +107,7 @@ label {
   margin-bottom: var(--spacing-2);
 }
 .description {
-  color: var(--input-description-color, #666);
+  color: var(--input-description-color, var(--description-color));
   margin: 0;
 }
 p {

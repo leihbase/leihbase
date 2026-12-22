@@ -151,7 +151,7 @@ td {
   }
 }
 tr.warn td.highlight {
-  color: rgb(172, 19, 19);
+  color: var(--danger-text-color);
 }
 tr.cancelled td {
   text-decoration: line-through;
@@ -159,12 +159,12 @@ tr.cancelled td {
 }
 
 tbody tr:hover {
-  background-color: rgba(0, 0, 0, 0.05);
+  background-color: var(--hover-overlay-color);
   cursor: pointer;
 }
 
 .check {
-  color: #15b845;
+  color: var(--success-text-color);
   stroke-width: 3px;
 }
 .xmark {
@@ -177,7 +177,7 @@ tbody tr:hover {
 }
 .not-accepted {
   display: inline-flex;
-  color: rgb(172, 19, 19);
+  color: var(--danger-text-color);
   svg {
     flex-shrink: 0;
     width: 1.1em;

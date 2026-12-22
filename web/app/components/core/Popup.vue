@@ -36,8 +36,8 @@ watch(open, (isOpening) => {
   position: absolute;
   top: calc(100% + 4px);
   padding: 0.75rem;
-  border: 1px solid #ccc;
-  background-color: white;
+  border: 1px solid var(--popup-border-color);
+  background-color: var(--surface-color);
   z-index: 90;
 }
 </style>

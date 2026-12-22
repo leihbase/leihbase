@@ -21,8 +21,8 @@ withDefaults(defineProps<{ size?: "md" | "sm" }>(), { size: "md" });
 }
 
 .spinner {
-  border: calc(2px + var(--size) * 0.0625) solid rgba(0, 0, 0, 0.1);
-  border-top: calc(2px + var(--size) * 0.0625) solid rgba(0, 0, 0, 0.8);
+  border: calc(2px + var(--size) * 0.0625) solid var(--spinner-track-color);
+  border-top: calc(2px + var(--size) * 0.0625) solid var(--spinner-color);
   border-radius: 50%;
   width: var(--size);
   height: var(--size);

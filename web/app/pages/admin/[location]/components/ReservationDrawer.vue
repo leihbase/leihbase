@@ -459,7 +459,7 @@ footer {
   margin: 0;
 }
 .borrow-agreement .load-error {
-  color: rgb(172, 19, 19);
+  color: var(--danger-text-color);
 }
 .borrow-agreement .status {
   display: flex;
@@ -472,10 +472,10 @@ footer {
   height: 1.1em;
 }
 .borrow-agreement .accepted svg {
-  color: #15b845;
+  color: var(--success-text-color);
 }
 .borrow-agreement .not-accepted svg {
-  color: rgb(172, 19, 19);
+  color: var(--danger-text-color);
 }
 .sent-emails ul {
   list-style: none;
