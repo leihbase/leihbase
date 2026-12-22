@@ -186,7 +186,11 @@
   @media (prefers-color-scheme: dark) {
     :root,
     [data-base-theme] {
-      --primary-text-color: color-mix(in srgb, var(--background-color) 8%, #fff);
+      --primary-text-color: color-mix(
+        in srgb,
+        var(--background-color) 8%,
+        #fff
+      );
       --input-background-color: color-mix(
         in srgb,
         var(--background-color) 90%,
@@ -219,7 +223,11 @@
         var(--text-color) 25%,
         var(--background-color)
       );
-      --hover-overlay-color: color-mix(in srgb, var(--text-color) 7%, transparent);
+      --hover-overlay-color: color-mix(
+        in srgb,
+        var(--text-color) 7%,
+        transparent
+      );
       --danger-text-color: color-mix(in srgb, #ff6b6b 75%, var(--text-color));
       --error-text-color: color-mix(in srgb, #ff8a65 75%, var(--text-color));
       --success-text-color: color-mix(in srgb, #4cd486 75%, var(--text-color));
@@ -228,7 +236,11 @@
         var(--info-color) 30%,
         var(--background-color)
       );
-      --spinner-track-color: color-mix(in srgb, var(--text-color) 15%, transparent);
+      --spinner-track-color: color-mix(
+        in srgb,
+        var(--text-color) 15%,
+        transparent
+      );
       --spinner-color: color-mix(in srgb, var(--text-color) 85%, transparent);
       --description-color: var(--text-color-light);
     }
