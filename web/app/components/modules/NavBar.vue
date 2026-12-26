@@ -99,7 +99,7 @@ function handleLogout() {
 @use "@/assets/styles/breakpoints";
 
 header {
-  --header-text-color: color-mix(in srgb, var(--background-color) 50%, #fff);
+  --header-text-color: var(--primary-text-color);
   display: flex;
   justify-content: center;
   position: sticky;
@@ -169,7 +169,7 @@ header {
   .popover {
     position: absolute;
     top: 100%;
-    background-color: white;
+    background-color: var(--surface-color);
     border-radius: var(--border-radius);
     padding: 0.25rem 0;
     width: 10rem;

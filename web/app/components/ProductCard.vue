@@ -81,7 +81,7 @@ const component = computed(() => {
 
 <style lang="scss" scoped>
 .root {
-  background-color: white;
+  background-color: var(--surface-color);
   border-radius: var(--border-radius);
   display: flex;
   flex-direction: column;

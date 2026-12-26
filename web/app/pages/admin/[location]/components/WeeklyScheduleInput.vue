@@ -168,7 +168,7 @@ function removeRange(day: WeekDay, index: number) {
 .error {
   display: block;
   margin-top: var(--spacing-1);
-  color: #d55136;
+  color: var(--error-text-color);
 }
 @media (max-width: 900px) {
   .day {

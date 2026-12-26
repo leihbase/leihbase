@@ -168,11 +168,11 @@ table {
   border-collapse: collapse;
 }
 table tr:hover {
-  background-color: #f9f9f9;
+  background-color: var(--surface-muted-color);
   cursor: pointer;
 }
 table td {
-  border: 1px solid #f3f3f3;
+  border: 1px solid var(--surface-muted-border-color);
   padding: 0.25rem 0.5rem;
 }
 </style>

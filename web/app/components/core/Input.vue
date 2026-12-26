@@ -112,7 +112,7 @@ const id = props.id || useId();
   border-radius: 0 var(--input-border-radius) var(--input-border-radius) 0;
 }
 .error {
-  color: #d55136;
+  color: var(--error-text-color);
 }
 p {
   margin: 0;

@@ -166,7 +166,7 @@ function isEndDateDisallowed(date: Date): boolean {
   padding: 1rem;
   font-size: 0.9375rem;
   line-height: 1.6;
-  background-color: #ecf4fe;
+  background-color: var(--range-highlight-color);
   border-radius: var(--border-radius);
   margin: 0;
 }

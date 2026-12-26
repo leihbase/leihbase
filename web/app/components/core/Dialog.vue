@@ -109,7 +109,7 @@ dialog {
   z-index: 40;
   overflow-y: visible;
   padding: 0;
-  background-color: white;
+  background-color: var(--surface-color);
   border: 0;
   border-radius: var(--border-radius);
   animation-name: dialog-out;
